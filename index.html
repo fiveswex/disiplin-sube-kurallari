@@ -3,149 +3,297 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EGM | Disiplin Şube Başkanlığı</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disiplin Şube | Personel Portalı</title>
 <style>
-:root{--bg:#080e18;--panel:#101c2d;--gold:#c9a96a;--text:#edf1f7;--muted:#a0aec0}
+:root {
+--bg:#080e18;
+--panel:#111d2e;
+--gold:#c9a45e;
+--white:#f1f3f6;
+--muted:#a3afbf;
+--border:#293b53;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
-header{height:76px;background:#0d1726;border-bottom:1px solid #28374b;display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:sticky;top:0;z-index:10}
+html{scroll-behavior:smooth}
+body{
+margin:0;background:var(--bg);color:var(--white);
+font-family:Arial,sans-serif;
+}
+header{
+height:78px;background:#0c1625;
+border-bottom:1px solid var(--border);
+display:flex;align-items:center;justify-content:space-between;
+padding:0 6%;position:sticky;top:0;z-index:10;
+}
 .brand{display:flex;align-items:center;gap:13px}
-.emblem{width:49px;height:49px;border:2px solid var(--gold);border-radius:50% 50% 45% 45%;display:grid;place-items:center;color:var(--gold);font-size:25px;background:#17263a;box-shadow:0 0 15px #c9a96a22}
-.brand strong{font-size:14px;letter-spacing:1px}
-.brand small{display:block;color:var(--gold);font-size:10px;margin-top:5px;letter-spacing:1.5px}
-.status{color:#9bd6b1;font-size:11px;border:1px solid #285a42;padding:8px 12px;border-radius:20px}
-main{max-width:1450px;margin:auto;padding:30px 5%}
-.hero{height:440px;position:relative;border-radius:15px;overflow:hidden;background:url('ofis.webp') center 45%/cover;border:1px solid #34445b}
-.overlay{position:absolute;inset:0;background:linear-gradient(90deg,#080e18ee 0%,#080e18a8 48%,#080e1830 100%);display:flex;align-items:center;padding:6%}
-.hero-content{max-width:550px}
-.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:42px;line-height:1.15;margin:18px 0}
-.hero p{color:#d0d8e4;line-height:1.8;font-size:14px}
-.btn{display:inline-block;background:var(--gold);color:#111827;text-decoration:none;padding:13px 19px;border-radius:5px;font-weight:bold;font-size:12px;margin-top:12px}
-.section-title{margin:48px 0 20px}
-.section-title small{color:var(--gold);letter-spacing:2px}
-.section-title h2{font-size:25px;margin:9px 0}
-.search{width:100%;background:#111e30;border:1px solid #30435c;color:white;padding:15px;border-radius:7px;margin:8px 0 20px;outline:none}
-.search:focus{border-color:var(--gold)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.card{background:var(--panel);border:1px solid #263951;border-radius:10px;padding:23px;transition:.2s}
-.card:hover{border-color:var(--gold);transform:translateY(-4px)}
-.card .ico{font-size:25px;color:var(--gold)}
-.card h3{font-size:16px;margin:15px 0 8px}
-.card p{font-size:13px;color:var(--muted);line-height:1.6;min-height:38px}
-.card button{background:transparent;border:0;color:var(--gold);cursor:pointer;font-weight:bold;padding:10px 0}
-.team{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;background:#101c2d;border:1px solid #283950;border-radius:12px;padding:18px;margin-top:45px}
-.team img{width:100%;height:300px;object-fit:cover;border-radius:8px}
-.team h2{font-size:25px}
-.team p{color:var(--muted);line-height:1.8;font-size:14px}
-#detail{display:none;background:var(--panel);border:1px solid #33455d;border-radius:12px;padding:28px;margin-top:20px;line-height:1.8}
-#detail h2{color:var(--gold)}
-#detail li{padding:8px 0;color:#d2dbe7}
-.back{background:#243750;color:white;border:0;padding:11px 16px;border-radius:5px;cursor:pointer}
-footer{margin-top:65px;background:#0d1726;border-top:1px solid #28374b;text-align:center;padding:35px 15px;color:#91a0b4;font-size:12px;line-height:2}
-@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{height:400px}.hero h1{font-size:32px}.team{grid-template-columns:1fr}}
-@media(max-width:520px){header{padding:0 4%}.status{display:none}.grid{grid-template-columns:1fr}.hero h1{font-size:28px}.hero{height:420px}.overlay{padding:7%}}
+.logo{
+width:48px;height:48px;border:2px solid var(--gold);
+border-radius:50%;display:grid;place-items:center;
+color:var(--gold);font-size:25px;
+}
+.brand strong{font-size:13px;letter-spacing:1px}
+.brand small{display:block;color:var(--gold);font-size:10px;margin-top:5px}
+nav{display:flex;gap:24px}
+nav a{color:#c6ced9;text-decoration:none;font-size:12px}
+nav a:hover{color:var(--gold)}
+main{max-width:1400px;margin:auto;padding:35px 5%}
+.hero{
+height:430px;border-radius:12px;overflow:hidden;
+background:url('ofis.png') center/cover;
+border:1px solid var(--border);position:relative;
+}
+.hero:before{
+content:"";position:absolute;inset:0;
+background:linear-gradient(90deg,#080e18ed,#080e1880,transparent);
+}
+.hero-content{
+position:absolute;top:50%;left:7%;
+transform:translateY(-50%);max-width:570px;
+}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}
+.hero h1{font-size:39px;line-height:1.2;margin:17px 0}
+.hero p{color:#c4cedb;font-size:14px;line-height:1.8}
+.btn{
+display:inline-block;background:var(--gold);color:#101725;
+padding:13px 19px;text-decoration:none;
+font-size:12px;font-weight:bold;border-radius:4px;margin-top:12px;
+}
+.section{margin-top:65px}
+.heading{margin-bottom:25px}
+.heading small{color:var(--gold);letter-spacing:3px;font-size:10px}
+.heading h2{font-size:27px;margin:10px 0}
+.heading p{font-size:13px;color:var(--muted)}
+.roster{
+display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+}
+.person{
+background:linear-gradient(180deg,#17253a,#0e1827);
+border:1px solid #35445a;border-radius:9px;
+overflow:hidden;text-align:center;transition:.25s;
+}
+.person:hover{transform:translateY(-6px);border-color:var(--gold)}
+.person img{
+width:100%;height:290px;object-fit:cover;
+object-position:center top;
+}
+.person-info{padding:20px 12px 23px}
+.rank-badge{
+width:55px;height:55px;border:1px solid var(--gold);
+border-radius:50%;margin:-48px auto 15px;
+position:relative;background:#101b2b;
+display:grid;place-items:center;
+color:var(--gold);font-size:24px;
+}
+.person h3{font-size:18px;margin:8px 0}
+.job{color:var(--gold);font-size:12px;min-height:30px}
+.rank{font-size:12px;color:#c4cedb;margin:13px 0}
+.sicil{
+border-top:1px solid #34445a;
+padding-top:13px;color:#d7dce5;font-size:13px;
+}
+.sicil strong{color:var(--gold);font-size:16px;display:block;margin-top:7px}
+.active{
+display:inline-block;margin-top:15px;
+padding:7px 13px;border:1px solid #32674a;
+border-radius:20px;color:#92d8aa;font-size:11px;
+}
+.active:before{content:"● ";color:#46c879}
+.team-photo{
+margin-top:50px;display:grid;
+grid-template-columns:1.2fr 1fr;gap:25px;
+align-items:center;background:var(--panel);
+border:1px solid var(--border);padding:18px;border-radius:10px;
+}
+.team-photo img{width:100%;height:300px;object-fit:cover;border-radius:6px}
+.team-photo p{color:var(--muted);font-size:14px;line-height:1.8}
+.rules{
+display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+}
+.rule{
+background:var(--panel);padding:23px;
+border:1px solid var(--border);border-radius:8px;
+}
+.rule .icon{font-size:25px;color:var(--gold)}
+.rule h3{font-size:15px}
+.rule p{font-size:12px;color:var(--muted);line-height:1.7}
+footer{
+margin-top:75px;text-align:center;padding:35px 15px;
+background:#0c1625;border-top:1px solid var(--border);
+color:var(--muted);font-size:11px;line-height:2;
+}
+footer strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:900px){
+.roster{grid-template-columns:repeat(2,1fr)}
+nav{gap:10px}
+.team-photo{grid-template-columns:1fr}
+}
+@media(max-width:550px){
+header{padding:0 4%}
+nav{display:none}
+.brand strong{font-size:10px}
+.hero{height:390px}
+.hero h1{font-size:29px}
+.roster{grid-template-columns:1fr}
+.person img{height:350px}
+.rules{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
+
 <header>
 <div class="brand">
-<div class="emblem">✦</div>
+<div class="logo">✦</div>
 <div>
 <strong>T.C. EMNİYET GENEL MÜDÜRLÜĞÜ</strong>
 <small>DİSİPLİN ŞUBE BAŞKANLIĞI</small>
 </div>
 </div>
-<div class="status">● PERSONEL PORTALI</div>
+<nav>
+<a href="#anasayfa">Ana Sayfa</a>
+<a href="#kadro">Personel Kadrosu</a>
+<a href="#kurumsal">Kurumsal</a>
+<a href="#kurallar">Yönetmelikler</a>
+</nav>
 </header>
 
 <main>
-<section class="hero">
-<div class="overlay">
+
+<section class="hero" id="anasayfa">
 <div class="hero-content">
 <div class="eyebrow">İSTANBUL EMNİYET MÜDÜRLÜĞÜ</div>
-<h1>Disiplin ve Denetleme Şube Başkanlığı</h1>
-<p>Emniyet teşkilatında disiplinin, düzenin ve kurumsal sorumluluğun korunması amacıyla hazırlanan personel bilgilendirme platformu.</p>
-<a href="#yonetmelikler" class="btn">YÖNETMELİKLERİ İNCELE →</a>
-</div>
-</div>
-</section>
-
-<section id="yonetmelikler">
-<div class="section-title">
-<small>KURUMSAL DOKÜMANTASYON</small>
-<h2>Yönetmelik ve Talimatnameler</h2>
-<p style="color:#91a0b4;font-size:13px">Görev esasları, personel kuralları ve disiplin talimatları.</p>
-</div>
-<input class="search" id="search" placeholder="Yönetmelik veya talimat ara..." oninput="filterCards()">
-<div class="grid" id="cards"></div>
-<div id="detail">
-<button class="back" onclick="closeDetail()">← TÜM YÖNETMELİKLERE DÖN</button>
-<div id="content"></div>
+<h1>Disiplin Şube Başkanlığı</h1>
+<p>
+Emniyet teşkilatında disiplin, tarafsızlık ve kurumsal
+düzenin korunması amacıyla oluşturulan personel
+bilgilendirme ve yönetim platformu.
+</p>
+<a href="#kadro" class="btn">PERSONEL KADROSUNU İNCELE →</a>
 </div>
 </section>
 
-<section class="team">
-<img src="ekip.webp" alt="Disiplin Şube personel ekibi">
+<section class="section" id="kadro">
+<div class="heading">
+<small>KURUMSAL TEŞKİLAT YAPISI</small>
+<h2>Disiplin Şube Personel Kadrosu</h2>
+<p>Şube yönetimi ve görevli personellerin resmî kadro bilgileri.</p>
+</div>
+
+<div class="roster">
+
+<div class="person">
+<img src="mete.png" alt="Mete Bayraktar">
+<div class="person-info">
+<div class="rank-badge">✦</div>
+<h3>Mete Bayraktar</h3>
+<div class="job">Disiplin Şube Müdürü</div>
+<div class="rank">Rütbe: Başkomiser</div>
+<div class="sicil">Personel Sicil Numarası<strong>46-01</strong></div>
+<div class="active">Görevde</div>
+</div>
+</div>
+
+<div class="person">
+<img src="timur.png" alt="Timur Arslan">
+<div class="person-info">
+<div class="rank-badge">✦</div>
+<h3>Timur Arslan</h3>
+<div class="job">Disiplin Şube Amiri</div>
+<div class="rank">Rütbe: Başkomiser</div>
+<div class="sicil">Personel Sicil Numarası<strong>46-10</strong></div>
+<div class="active">Görevde</div>
+</div>
+</div>
+
+<div class="person">
+<img src="emre.png" alt="Emre Yılmaz">
+<div class="person-info">
+<div class="rank-badge">✦</div>
+<h3>Emre Yılmaz</h3>
+<div class="job">Disiplin Şube Amir Yardımcısı</div>
+<div class="rank">Rütbe: Bilgi Bekleniyor</div>
+<div class="sicil">Personel Sicil Numarası<strong>46-20</strong></div>
+<div class="active">Görevde</div>
+</div>
+</div>
+
+<div class="person">
+<img src="can.png" alt="Can Korkmaz">
+<div class="person-info">
+<div class="rank-badge">✦</div>
+<h3>Can Korkmaz</h3>
+<div class="job">Disiplin Şube Komiseri – Sorumlu</div>
+<div class="rank">Rütbe: Komiser</div>
+<div class="sicil">Personel Sicil Numarası<strong>46-30</strong></div>
+<div class="active">Görevde</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="team-photo" id="kurumsal">
+<img src="ekip.png" alt="Disiplin Şube ekibi">
 <div>
 <div class="eyebrow">KURUMSAL YAPI</div>
-<h2>Disiplin Şube Personel Teşkilatı</h2>
-<p>Disiplin Şube bünyesinde görev alan personeller, tarafsızlık, sorumluluk ve görev ciddiyeti ilkeleri doğrultusunda hareket eder.</p>
-<p>Her personel görevini usulüne uygun şekilde yerine getirmekle yükümlüdür.</p>
+<h2>Disiplin ve Teftiş Teşkilatı</h2>
+<p>
+Disiplin Şube personelleri görevlerini tarafsızlık,
+ciddiyet ve sorumluluk ilkeleri çerçevesinde yürütür.
+Kurumsal düzenin korunması ve personel disiplininin
+sağlanması temel görev anlayışıdır.
+</p>
 </div>
 </section>
+
+<section class="section" id="kurallar">
+<div class="heading">
+<small>PERSONEL BİLGİLENDİRME</small>
+<h2>Yönetmelik ve Talimatlar</h2>
+</div>
+<div class="rules">
+<div class="rule">
+<div class="icon">⚖</div>
+<h3>Personel Kuralları</h3>
+<p>Kurul üyelerinin davranış, sorumluluk ve görev esasları.</p>
+</div>
+<div class="rule">
+<div class="icon">🔎</div>
+<h3>Teftiş ve Denetleme</h3>
+<p>Personel denetleme ve teftiş uygulamalarının işleyişi.</p>
+</div>
+<div class="rule">
+<div class="icon">🎥</div>
+<h3>Video Kayıt ve Delil</h3>
+<p>İşlemlerde kanıt ve kayıt zorunluluğuna ilişkin esaslar.</p>
+</div>
+<div class="rule">
+<div class="icon">🏛</div>
+<h3>Kurul Yönetimi</h3>
+<p>Kurul üyelerinin yetki, görev ve sorumlulukları.</p>
+</div>
+<div class="rule">
+<div class="icon">👔</div>
+<h3>Kıyafet Yönetmeliği</h3>
+<p>Personelin görevine ve rütbesine uygun görünüm esasları.</p>
+</div>
+<div class="rule">
+<div class="icon">🚔</div>
+<h3>Devriye ve Birim Temsili</h3>
+<p>Devriye faaliyetlerinde birim kimliği ve görev düzeni.</p>
+</div>
+</div>
+</section>
+
 </main>
 
 <footer>
-<strong style="color:#c9a96a">T.C. EMNİYET GENEL MÜDÜRLÜĞÜ</strong><br>
+<strong>T.C. EMNİYET GENEL MÜDÜRLÜĞÜ</strong><br>
 DİSİPLİN ŞUBE BAŞKANLIĞI<br>
-Personel Bilgilendirme ve Yönetmelik Portalı<br>
-© 2026
+Personel ve Kurumsal Bilgilendirme Portalı<br>
+© 2026 | FiveM Roleplay
 </footer>
 
-<script>
-const rules=[
-{icon:"📘",title:"Personel Kuralları",desc:"Kurul üyelerinin davranış ve sorumluluk esasları.",items:["Ego, kibir ve üstünlük taslama davranışları yasaktır.","Hiçbir kurul üyesi diğer personellerden üstün değildir.","Disiplin Şube yalnızca Emniyetin düzeni için faaliyet gösterir.","Kurul içerisinde ciddiyetsizlik ve laubaliliğe müsamaha gösterilmez.","Görev esnasında ciddiyet korunmalıdır."]},
-{icon:"🔎",title:"Teftiş ve Denetleme",desc:"Personel denetleme ve teftiş usulleri.",items:["Personeller eşit şekilde denetlenmelidir.","Teftiş sırasında personele bağırmak ve azarlamak yasaktır.","Tespit edilen ihlaller video kaydıyla belgelenmelidir.","Personelin hatası doğrudan tartışma konusu yapılmamalıdır.","Gerekli kayıtlar Disiplin Kuruluna sevk edilmelidir."]},
-{icon:"⚖️",title:"Disiplin İşlemleri",desc:"Sevk, değerlendirme ve yaptırım esasları.",items:["İhlaller delilleriyle birlikte kurula iletilmelidir.","İşlemler tarafsızlık ve eşitlik ilkesiyle yürütülmelidir.","Şahsi husumet kararlara etki edemez.","İhlalin niteliğine uygun işlem uygulanmalıdır."]},
-{icon:"🎥",title:"Video Kayıt ve Delil",desc:"Kayıt zorunluluğu ve delil güvenliği.",items:["Görev esnasında video kayıtları açık tutulmalıdır.","Teftiş ve denetleme işlemleri kayıt altına alınmalıdır.","Kanıtsız disiplin işlemi yapılamaz.","Kayıtlar silinmemeli veya değiştirilmemelidir."]},
-{icon:"👔",title:"Kıyafet Yönetmeliği",desc:"Üniforma ve görünüm kuralları.",items:["Personeller görevlerine ve rütbelerine uygun kıyafet giymelidir.","Başka makamların görünümü taklit edilmemelidir.","Her personel kendi makamının bilincinde hareket etmelidir."]},
-{icon:"🚔",title:"Devriye ve Birim Temsili",desc:"Devriye esnasında kimlik ve görev esasları.",items:["Normal devriye faaliyetlerinde personel kendi birimi adına hareket etmelidir.","Disiplin Şube kimliği yalnızca resmî teftiş ve denetleme görevlerinde kullanılmalıdır.","Şube kimliği üstünlük kurmak amacıyla kullanılamaz."]},
-{icon:"🏛️",title:"Kurul Yönetimi",desc:"Kurul üyelerinin görev disiplini.",items:["Kurul üyeleri görevlerini tarafsız yürütmelidir.","Yetki şahsi çıkarlar doğrultusunda kullanılamaz.","Talimatnameye aykırı davranışlar disiplin değerlendirmesine alınır.","İhlalin ağırlığına göre gerekli yaptırımlar uygulanır."]}
-];
-const cards=document.getElementById("cards");
-function render(data){
-cards.innerHTML="";
-data.forEach(rule=>{
-const c=document.createElement("article");c.className="card";
-const i=document.createElement("div");i.className="ico";i.textContent=rule.icon;
-const h=document.createElement("h3");h.textContent=rule.title;
-const p=document.createElement("p");p.textContent=rule.desc;
-const b=document.createElement("button");b.textContent="TALİMATI İNCELE →";b.onclick=()=>openDetail(rule);
-c.append(i,h,p,b);cards.append(c);
-});
-}
-function openDetail(rule){
-cards.style.display="none";
-document.getElementById("search").style.display="none";
-document.getElementById("detail").style.display="block";
-const content=document.getElementById("content");content.innerHTML="";
-const h=document.createElement("h2");h.textContent=rule.title;
-const ul=document.createElement("ol");
-rule.items.forEach(item=>{const li=document.createElement("li");li.textContent=item;ul.append(li)});
-content.append(h,ul);window.scrollTo(0,0);
-}
-function closeDetail(){
-cards.style.display="grid";
-document.getElementById("search").style.display="block";
-document.getElementById("detail").style.display="none";
-}
-function filterCards(){
-const q=document.getElementById("search").value.toLocaleLowerCase("tr");
-render(rules.filter(r=>(r.title+" "+r.desc).toLocaleLowerCase("tr").includes(q)));
-}
-render(rules);
-</script>
 </body>
 </html>
